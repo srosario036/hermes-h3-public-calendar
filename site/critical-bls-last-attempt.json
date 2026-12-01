@@ -1,13 +1,19 @@
 {
-  "at": "2026-12-01T02:30:06.215784+00:00",
+  "at": "2026-12-01T22:47:59.468808+00:00",
   "failures": {},
   "all_macro_coverage_GO": false,
   "status": "verified_listed_series_only",
   "assessment": {
     "listed_critical_BLS_series_verified": true,
-    "events_today": [],
-    "acquired_at": "2026-12-01T02:30:06.116906+00:00",
-    "valid_until": "2026-12-01T08:30:06.116906+00:00",
+    "events_today": [
+      {
+        "at": "2026-12-01T10:00:00-05:00",
+        "name": "Job Openings and Labor Turnover Survey",
+        "reference_period": "October 2026"
+      }
+    ],
+    "acquired_at": "2026-12-01T22:47:59.180828+00:00",
+    "valid_until": "2026-12-02T04:47:59.180828+00:00",
     "absence_scope": "Published schedules of these five series only; not unscheduled releases or other publishers",
     "all_macro_coverage_GO": false,
     "trading_authorized": false

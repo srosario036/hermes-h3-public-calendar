@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T20:58:00.048756+00:00",
+  "at": "2026-12-05T03:40:36.765974+00:00",
   "failures": {},
   "all_macro_coverage_GO": false,
   "status": "verified_listed_series_only",
@@ -12,8 +12,8 @@
         "reference_period": "November 2026"
       }
     ],
-    "acquired_at": "2026-12-04T20:57:59.887534+00:00",
-    "valid_until": "2026-12-05T02:57:59.887534+00:00",
+    "acquired_at": "2026-12-05T03:40:36.757357+00:00",
+    "valid_until": "2026-12-05T09:40:36.757357+00:00",
     "absence_scope": "Published schedules of these five series only; not unscheduled releases or other publishers",
     "all_macro_coverage_GO": false,
     "trading_authorized": false

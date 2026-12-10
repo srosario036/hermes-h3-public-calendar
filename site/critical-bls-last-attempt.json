@@ -1,13 +1,19 @@
 {
-  "at": "2026-12-09T21:18:14.339153+00:00",
+  "at": "2026-12-10T10:29:33.094666+00:00",
   "failures": {},
   "all_macro_coverage_GO": false,
   "status": "verified_listed_series_only",
   "assessment": {
     "listed_critical_BLS_series_verified": true,
-    "events_today": [],
-    "acquired_at": "2026-12-09T21:18:14.115419+00:00",
-    "valid_until": "2026-12-10T03:18:14.115419+00:00",
+    "events_today": [
+      {
+        "at": "2026-12-10T08:30:00-05:00",
+        "name": "Consumer Price Index",
+        "reference_period": "November 2026"
+      }
+    ],
+    "acquired_at": "2026-12-10T10:29:33.014697+00:00",
+    "valid_until": "2026-12-10T16:29:33.014697+00:00",
     "absence_scope": "Published schedules of these five series only; not unscheduled releases or other publishers",
     "all_macro_coverage_GO": false,
     "trading_authorized": false

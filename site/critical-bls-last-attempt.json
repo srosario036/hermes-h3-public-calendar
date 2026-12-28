@@ -1,13 +1,13 @@
 {
-  "at": "2026-12-27T23:59:35.050709+00:00",
+  "at": "2026-12-28T06:53:23.506508+00:00",
   "failures": {},
   "all_macro_coverage_GO": false,
   "status": "verified_listed_series_only",
   "assessment": {
     "listed_critical_BLS_series_verified": true,
     "events_today": [],
-    "acquired_at": "2026-12-27T23:59:34.992188+00:00",
-    "valid_until": "2026-12-28T05:59:34.992188+00:00",
+    "acquired_at": "2026-12-28T06:53:23.365123+00:00",
+    "valid_until": "2026-12-28T12:53:23.365123+00:00",
     "absence_scope": "Published schedules of these five series only; not unscheduled releases or other publishers",
     "all_macro_coverage_GO": false,
     "trading_authorized": false

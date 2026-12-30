@@ -5,8 +5,8 @@
       "CPI": {
         "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
         "http_status": 200,
-        "acquired_at": "2026-12-29T21:17:41.741514+00:00",
-        "valid_until": "2026-12-30T03:17:41.741514+00:00",
+        "acquired_at": "2026-12-30T02:45:54.261481+00:00",
+        "valid_until": "2026-12-30T08:45:54.261481+00:00",
         "provider_Last_Modified_header": null,
         "provider_publication_at": null,
         "raw_sha256": "03d8ae706002d30efe72ab92b71902a4a58d3f5b17a7fcc5b06eafc2a1ee752f",
@@ -86,8 +86,8 @@
       "PPI": {
         "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
         "http_status": 200,
-        "acquired_at": "2026-12-29T21:17:41.765806+00:00",
-        "valid_until": "2026-12-30T03:17:41.765806+00:00",
+        "acquired_at": "2026-12-30T02:45:54.267540+00:00",
+        "valid_until": "2026-12-30T08:45:54.267540+00:00",
         "provider_Last_Modified_header": null,
         "provider_publication_at": null,
         "raw_sha256": "e92e4867a5657e31583f6725bde3d7b6db008cfdbf8c58cc9d2d595d0815c767",
@@ -167,8 +167,8 @@
       "Employment": {
         "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
         "http_status": 200,
-        "acquired_at": "2026-12-29T21:17:41.735976+00:00",
-        "valid_until": "2026-12-30T03:17:41.735976+00:00",
+        "acquired_at": "2026-12-30T02:45:54.255283+00:00",
+        "valid_until": "2026-12-30T08:45:54.255283+00:00",
         "provider_Last_Modified_header": null,
         "provider_publication_at": null,
         "raw_sha256": "6416c0c679f8fa99a1bf8ad0b701b98913a09dd7eee14ef3a927c6af37abadbb",
@@ -248,8 +248,8 @@
       "JOLTS": {
         "source": "https://www.bls.gov/schedule/news_release/jolts.htm",
         "http_status": 200,
-        "acquired_at": "2026-12-29T21:17:41.774576+00:00",
-        "valid_until": "2026-12-30T03:17:41.774576+00:00",
+        "acquired_at": "2026-12-30T02:45:54.273254+00:00",
+        "valid_until": "2026-12-30T08:45:54.273254+00:00",
         "provider_Last_Modified_header": null,
         "provider_publication_at": null,
         "raw_sha256": "37228deed92a870db953b11517cc3409856247ffb0e1bcaf771484568b3adf99",
@@ -324,8 +324,8 @@
       "ECI": {
         "source": "https://www.bls.gov/schedule/news_release/eci.htm",
         "http_status": 200,
-        "acquired_at": "2026-12-29T21:17:41.849128+00:00",
-        "valid_until": "2026-12-30T03:17:41.849128+00:00",
+        "acquired_at": "2026-12-30T02:45:54.249341+00:00",
+        "valid_until": "2026-12-30T08:45:54.249341+00:00",
         "provider_Last_Modified_header": null,
         "provider_publication_at": null,
         "raw_sha256": "2a52a6637d08ddc8f229730043b7222c9ff59f52c86e4d767b84940dc0b77f2b",
@@ -364,9 +364,9 @@
       "method": "BLS official calendar Eastern Time convention independently reviewed20Nov2026; series pages contain clock times without their own timezone marker. DST follows IANA rules, not fixed UTC offset."
     }
   },
-  "content_sha256": "56d63790963b01b9b179e40de83fef86d2ac2bc022ba91c4248079732a473c7c",
+  "content_sha256": "f319480c2b50e9cec3bbd4ce209a35b399aeb91adc51186759f3d922df28dc97",
   "collector_sha256": "7a725772cfae64fde9e7c9ef4b610ca2741ef8ab1170ea89d4e46450f4e2b6c3",
-  "run_id": "52615775091",
+  "run_id": "52665445065",
   "scope": "CPI/PPI/Employment/JOLTS/ECI only; not all BLS, Fed, BEA, Census, DOL or private-publisher events",
   "publisher_signature": false
 }
